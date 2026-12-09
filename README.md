@@ -21,3 +21,8 @@
     L ArgoCD 자동 감지 (자체 스케줄에 의해)
     L EKS Audo Mode 동기화 진행 (상태의 불일치 맞추는 과정)
     L Pod 업데이트 순차 교체 진행
+
+
+# Kubernetes 구성
+    - 기능별로 *.yaml 구성 -> kustomization.yaml에서 등록 및 제어
+    - /k8s/overlay/dev/kustomization.yaml -> ArgoCD가 원격 저장소에서 해시값 변화를 감지하도록 모니터링
