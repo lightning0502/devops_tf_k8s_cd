@@ -22,7 +22,7 @@ commonLabels:
 images:
 - name: WAS_IMAGE
   newName: 827913617635.dkr.ecr.ap-southeast-1.amazonaws.com/ai-cp2-12-sun-dev-ct/was
-  newTag: afe2132597e1
+  newTag: 57e17f151e0a
 - name: WEB_IMAGE
   newName: 827913617635.dkr.ecr.ap-southeast-1.amazonaws.com/ai-cp2-12-sun-dev-ct/web
-  newTag: afe2132597e1
+  newTag: 57e17f151e0a
