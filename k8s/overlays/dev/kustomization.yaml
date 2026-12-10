@@ -12,10 +12,17 @@ commonLabels:
   environment: dev
 
 # CI가 갱신하는 이미지 주소 및 태그. 실제 ECR/태그와 일치해야 한다.
+# images:
+# - name: WAS_IMAGE
+#   newName: 827913617635.dkr.ecr.ap-southeast-1.amazonaws.com/ai-cp2-12-sun-eks-stg/ecr-was
+#   newTag: k8s-auto
+# - name: WEB_IMAGE
+#   newName: 827913617635.dkr.ecr.ap-southeast-1.amazonaws.com/ai-cp2-12-sun-eks-stg/ecr-web
+#   newTag: k8s-auto
 images:
-- name: WAS_IMAGE
-  newName: 827913617635.dkr.ecr.ap-southeast-1.amazonaws.com/ai-cp2-12-sun-eks-auto-dev-ct/was
-  newTag: 34c23dd571dd
-- name: WEB_IMAGE
-  newName: 827913617635.dkr.ecr.ap-southeast-1.amazonaws.com/ai-cp2-12-sun-eks-auto-dev-ct/web
-  newTag: 34c23dd571dd
+  - name: WAS_IMAGE
+    newName: CHANGE_ME_WAS_ECR
+    newTag: CHANGE_ME_TAG
+  - name: WEB_IMAGE
+    newName: CHANGE_ME_WEB_ECR
+    newTag: CHANGE_ME_TAG
