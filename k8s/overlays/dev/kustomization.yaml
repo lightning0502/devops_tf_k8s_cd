@@ -20,9 +20,9 @@ commonLabels:
 #   newName: 827913617635.dkr.ecr.ap-southeast-1.amazonaws.com/ai-cp2-12-sun-eks-stg/ecr-web
 #   newTag: k8s-auto
 images:
-  - name: WAS_IMAGE
-    newName: CHANGE_ME_WAS_ECR
-    newTag: CHANGE_ME_TAG
-  - name: WEB_IMAGE
-    newName: CHANGE_ME_WEB_ECR
-    newTag: CHANGE_ME_TAG
+- name: WAS_IMAGE
+  newName: 827913617635.dkr.ecr.ap-southeast-1.amazonaws.com/ai-cp2-12-sun-dev-ct/was
+  newTag: afe2132597e1
+- name: WEB_IMAGE
+  newName: 827913617635.dkr.ecr.ap-southeast-1.amazonaws.com/ai-cp2-12-sun-dev-ct/web
+  newTag: afe2132597e1
